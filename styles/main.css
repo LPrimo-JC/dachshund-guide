@@ -439,6 +439,14 @@ tbody tr:nth-child(even) {
     height: 230px;
     object-fit: cover;
 }
+.product-card img[src="images/harness.jpg"] {
+    object-position: center 5%;
+}
+
+.product-card img[src="images/grooming.jpg"] {
+    object-fit: contain;
+    background-color: white;
+}
 
 .product-content {
     display: flex;
