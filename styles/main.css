@@ -353,6 +353,51 @@ tbody tr:nth-child(even) {
     color: #944b40;
 }
 
+/* Grooming page */
+.care-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.care-card {
+    background-color: #faf6ef;
+    border: 1px solid #e9dfd0;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.care-card h3 {
+    margin-top: 0;
+}
+
+.care-card p {
+    margin-bottom: 0;
+}
+
+/* Video section */
+.video-container {
+    max-width: 350px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    background-color: black;
+    border-radius: 8px;
+}
+
+.media-caption {
+    text-align: center;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
 /* Tablet layout */
 @media screen and (max-width: 900px) {
     .guide-container {
@@ -465,6 +510,14 @@ tbody tr:nth-child(even) {
     td {
         padding: 10px;
         font-size: 0.9em;
+    }
+
+    .care-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-container video {
+        max-height: 500px;
     }
 }
 
