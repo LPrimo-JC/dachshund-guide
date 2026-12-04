@@ -218,6 +218,27 @@ footer p {
     text-decoration: underline;
 }
 
+/* Health and wellness page */
+.health-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.health-container .content-section {
+    margin-bottom: 0;
+}
+
+.content-section a:not(.button) {
+    color: #65785c;
+    font-weight: bold;
+}
+
+.content-section a:not(.button):hover {
+    color: #49392d;
+}
+
 /* Tablet layout */
 @media screen and (max-width: 900px) {
     .guide-container {
@@ -308,6 +329,10 @@ footer p {
 
     .sage-image {
         width: 100%;
+    }
+
+    .health-container {
+        grid-template-columns: 1fr;
     }
 }
 
