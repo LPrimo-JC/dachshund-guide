@@ -122,3 +122,74 @@ footer {
 .button:focus {
     background-color: #4d6045;
 }
+
+/* Homepage featured guides */
+.guides {
+    padding: 30px 0 40px;
+}
+
+.guides h2 {
+    text-align: center;
+    font-size: 1.8em;
+    margin-bottom: 30px;
+}
+
+.guide-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.guide-card {
+    background-color: white;
+    border: 1px solid #e9dfd0;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.guide-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Adjust individual image positioning */
+.guide-card img[src="images/training.jpg"] {
+    object-position: center 40%;
+}
+
+.guide-card img[src="images/products.jpg"] {
+    object-position: center 80%;
+}
+
+/* Guide card content */
+.guide-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.guide-content h3 {
+    font-size: 1.15em;
+    margin-bottom: 10px;
+}
+
+.guide-content p {
+    font-size: 0.95em;
+    margin-bottom: 15px;
+}
+
+.guide-content a {
+    color: #65785c;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.guide-content a:hover,
+.guide-content a:focus {
+    text-decoration: underline;
+}
