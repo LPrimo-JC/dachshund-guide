@@ -439,6 +439,7 @@ tbody tr:nth-child(even) {
     height: 230px;
     object-fit: cover;
 }
+
 .product-card img[src="images/harness.jpg"] {
     object-position: center 5%;
 }
@@ -484,6 +485,113 @@ tbody tr:nth-child(even) {
     text-align: center;
 }
 
+/* Contact page layout */
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.contact-image {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* Feedback form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input:not([type="checkbox"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5cbbb;
+    border-radius: 4px;
+    background-color: #faf6ef;
+    color: #49392d;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid #65785c;
+    border-color: #65785c;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Form checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+.checkbox-group input {
+    accent-color: #65785c;
+}
+
+/* Form buttons */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.form-buttons .button,
+.reset-button {
+    border: none;
+    font-family: inherit;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 0;
+}
+
+.reset-button {
+    background-color: #e9dfd0;
+    color: #49392d;
+    padding: 12px 25px;
+    border-radius: 4px;
+}
+
+.reset-button:hover,
+.reset-button:focus {
+    background-color: #d5cbbb;
+}
+
+.form-note {
+    font-size: 0.85em;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+/* Website sitemap */
+.sitemap-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 25px;
+}
+
 /* Tablet layout */
 @media screen and (max-width: 900px) {
     .guide-container {
@@ -512,6 +620,10 @@ tbody tr:nth-child(even) {
 
     .product-container {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -629,6 +741,18 @@ tbody tr:nth-child(even) {
 
     .product-content {
         padding: 20px;
+    }
+
+    .sitemap-list {
+        grid-template-columns: 1fr;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
     }
 }
 
