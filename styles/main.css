@@ -592,6 +592,91 @@ tbody tr:nth-child(even) {
     gap: 10px 25px;
 }
 
+/* Interior page introduction */
+.page-intro {
+    text-align: center;
+    padding: 30px 20px;
+    margin-bottom: 30px;
+}
+
+.page-intro h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.page-intro p {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* General content sections */
+.content-section {
+    background-color: white;
+    border: 1px solid #e9dfd0;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.content-section h2 {
+    color: #49392d;
+    margin-bottom: 15px;
+}
+
+.content-section h3 {
+    color: #65785c;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.content-section p {
+    margin-bottom: 15px;
+}
+
+.content-section ul,
+.content-section ol {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+.content-section li {
+    margin-bottom: 5px;
+}
+
+/* Meet Sage section */
+.meet-sage {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #e9dfd0;
+    padding: 30px;
+    border-radius: 8px;
+    margin: 30px 0;
+}
+
+.sage-text {
+    flex: 1;
+}
+
+.sage-text h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.sage-text p {
+    margin-bottom: 15px;
+}
+
+.sage-image {
+    width: 35%;
+}
+
+.sage-image img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
 /* Tablet layout */
 @media screen and (max-width: 900px) {
     .guide-container {
@@ -698,6 +783,13 @@ tbody tr:nth-child(even) {
 
     .sage-image {
         width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    .sage-image img {
+        width: 100%;
+        height: auto;
     }
 
     .health-container {
@@ -754,89 +846,4 @@ tbody tr:nth-child(even) {
     .form-buttons button {
         width: 100%;
     }
-}
-
-/* Interior page introduction */
-.page-intro {
-    text-align: center;
-    padding: 30px 20px;
-    margin-bottom: 30px;
-}
-
-.page-intro h2 {
-    font-size: 2.2em;
-    margin-bottom: 10px;
-}
-
-.page-intro p {
-    max-width: 750px;
-    margin: 0 auto;
-}
-
-/* General content sections */
-.content-section {
-    background-color: white;
-    border: 1px solid #e9dfd0;
-    border-radius: 8px;
-    padding: 30px;
-    margin-bottom: 25px;
-}
-
-.content-section h2 {
-    color: #49392d;
-    margin-bottom: 15px;
-}
-
-.content-section h3 {
-    color: #65785c;
-    margin-top: 20px;
-    margin-bottom: 10px;
-}
-
-.content-section p {
-    margin-bottom: 15px;
-}
-
-.content-section ul,
-.content-section ol {
-    padding-left: 25px;
-    margin-bottom: 15px;
-}
-
-.content-section li {
-    margin-bottom: 5px;
-}
-
-/* Meet Sage section */
-.meet-sage {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    background-color: #e9dfd0;
-    padding: 30px;
-    border-radius: 8px;
-    margin: 30px 0;
-}
-
-.sage-text {
-    flex: 1;
-}
-
-.sage-text h2 {
-    font-size: 1.8em;
-    margin-bottom: 15px;
-}
-
-.sage-text p {
-    margin-bottom: 15px;
-}
-
-.sage-image {
-    width: 35%;
-}
-
-.sage-image img {
-    display: block;
-    width: 100%;
-    border-radius: 8px;
 }
